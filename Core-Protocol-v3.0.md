@@ -5,6 +5,7 @@ For each of the following features, should they be defined and supported by the 
 * Hard & soft links
 * Truncating edge chunks
 * Variable length dimensions
+* Infinite (unbounded) length dimensions
 * Datetime and timedelta dtypes
 * Structure dtypes
 * Variable size dtypes
